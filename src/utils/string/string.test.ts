@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
 import { capitalizeFirstLetter, getByteSize } from "./string.util";
+import { describe, expect, it } from "vitest";
 
 describe("capitalizeFirstLetter", () => {
   it("must capitalize the first letter of a word", () => {

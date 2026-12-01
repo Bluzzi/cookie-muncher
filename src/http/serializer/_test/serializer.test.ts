@@ -1,6 +1,6 @@
-import { describe, expect, it } from "vitest";
-import { cookie, cookieString } from "./serializer.mock";
 import { serializeCookie } from "../serializer";
+import { cookie, cookieString } from "./serializer.mock";
+import { describe, expect, it } from "vitest";
 
 describe("serializeCookie", () => {
   it("should return a string with only the cookie name and value when no options are provided", () => {

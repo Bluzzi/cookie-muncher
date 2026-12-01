@@ -1,7 +1,7 @@
 import type { Cookie, DomCookieOptions } from "#/typing/cookie";
 import { serializeCookie } from "#/http/serializer";
-import { getByteSize } from "#/utils/string";
 import { cookieMaxByteSize, cookieMaxCount, isCookieEnabled } from "#/utils/cookie";
+import { getByteSize } from "#/utils/string";
 
 export const setCookie = (cookie: Cookie, options: DomCookieOptions = {}): void => {
   isCookieEnabled();

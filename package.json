@@ -24,14 +24,15 @@
     "url": "git+https://github.com/Bluzzi/cookie-muncher.git"
   },
   "devDependencies": {
-    "@bluzzi/eslint-config": "^2.0.0",
-    "@types/node": "^22.10.5",
-    "@vitest/ui": "^2.1.8",
-    "eslint": "^9.18.0",
-    "jsdom": "^26.0.0",
-    "tsup": "^8.0.1",
-    "typescript": "^5.7.3",
-    "vitest": "^2.1.8"
+    "@bluzzi/eslint-config": "^2.4.2",
+    "@types/node": "^26.6.11",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "@vitest/ui": "^5.1.2",
+    "eslint": "^10.16.0",
+    "jsdom": "^31.0.1",
+    "tsup": "^9.0.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vitest": "^5.1.2"
   },
   "keywords": [
     "cookie",

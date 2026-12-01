@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/setup-node@v3
+        with:
+          node-version: 24
       - uses: actions/checkout@v3
       - name: Install dependencies
         run: npm install
@@ -22,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/setup-node@v3
+        with:
+          node-version: 24
       - uses: actions/checkout@v3
       - name: Install dependencies
         run: npm install

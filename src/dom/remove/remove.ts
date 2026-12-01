@@ -1,7 +1,7 @@
 import type { RemoveDomCookieOptions } from "#/typing/cookie";
 import { serializeCookie } from "#/http/serializer";
-import { CookieMaxAge } from "#/utils/duration";
 import { isCookieEnabled } from "#/utils/cookie";
+import { CookieMaxAge } from "#/utils/duration";
 
 export const removeCookie = (name: string, options?: RemoveDomCookieOptions): void => {
   isCookieEnabled();
