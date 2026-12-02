@@ -1,7 +1,7 @@
-import { getAllCookies } from "./get-all";
 import { getCookie } from "./get";
-import { setCookie } from "./set";
+import { getAllCookies } from "./get-all";
 import { removeCookie } from "./remove";
+import { setCookie } from "./set";
 
 export const domCookie = {
   getAll: getAllCookies,

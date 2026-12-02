@@ -1,6 +1,6 @@
-import { describe, expect, it } from "vitest";
 import { parseCookies } from "../parser";
 import { encodedCookies, multipleCookies, singleCookie, whitespaceCookies } from "./parser.mock";
+import { describe, expect, it } from "vitest";
 
 describe("parseCookies", () => {
   it("should return an empty array for an empty string", () => {

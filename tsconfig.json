@@ -24,10 +24,12 @@
     /* If your code runs in the DOM: */
     "lib": ["es2022", "dom", "dom.iterable"],
 
+    /* Global types (defaults to none since TypeScript 6): */
+    "types": ["node"],
+
     /* Custom paths: */
-    "baseUrl": ".",
     "paths": {
       "#/*": ["./src/*"]
-    },
+    }
   }
 }

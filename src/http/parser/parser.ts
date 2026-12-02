@@ -8,7 +8,7 @@ export const parseCookies = (cookies: string): Cookie[] => {
 
   return cookies
     .split(";")
-    .filter(str => (/^\s*([\w!#$%&'*+\-.^_`|~]+)\s*=\s*([^;]*)\s*$/u).test(str))
+    .filter((str) => (/^\s*([\w!#$%&'*+\-.^_`|~]+)\s*=\s*([^;]*)\s*$/u).test(str))
     .map((cookie) => {
       const [rawName, rawValue] = cookie.split("=");
 

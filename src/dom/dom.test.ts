@@ -1,8 +1,8 @@
-import { afterEach, describe, expect, it } from "vitest";
-import { getAllCookies } from "./get-all";
-import { setCookie } from "./set";
 import { getCookie } from "./get";
+import { getAllCookies } from "./get-all";
 import { removeCookie } from "./remove";
+import { setCookie } from "./set";
+import { afterEach, describe, expect, it } from "vitest";
 
 describe("domCookie functions", () => {
   afterEach(() => {
@@ -45,14 +45,14 @@ describe("domCookie functions", () => {
     // 4096 bytes: large=a*4082; Path=/
     expect(() => {
       setCookie({ name: "large", value: "a".repeat(4082) });
-    }).not.toThrowError(
+    }).not.toThrow(
       "The size of this cookie is greater than 4096 bytes, most browsers limit the number of cookies to this size",
     );
 
     // 4097 bytes: large=a*4083; Path=/
     expect(() => {
       setCookie({ name: "large", value: "a".repeat(4083) });
-    }).toThrowError(
+    }).toThrow(
       "The size of this cookie is greater than 4096 bytes, most browsers limit the number of cookies to this size",
     );
   });
@@ -64,14 +64,14 @@ describe("domCookie functions", () => {
     // 50th cookie:
     expect(() => {
       setCookie({ name: "bar", value: "foo" });
-    }).not.toThrowError(
+    }).not.toThrow(
       "You have more than 50 cookies, most browsers limit the number of cookies to 50",
     );
 
     // 51th cookie:
     expect(() => {
       setCookie({ name: "foo", value: "bar" });
-    }).toThrowError(
+    }).toThrow(
       "You have more than 50 cookies, most browsers limit the number of cookies to 50",
     );
   });
