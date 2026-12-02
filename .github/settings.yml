@@ -1,0 +1,4 @@
+# Applied by the Repository Settings app (https://github.com/apps/settings):
+repository:
+  # Dependabot alerts:
+  enable_vulnerability_alerts: true
